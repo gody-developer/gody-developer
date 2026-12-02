@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+SAKKARIN.SMM+%F0%9F%91%8B;I+build+fast%2C+playful+and+reliable+things;for+the+web+%26+mobile+%F0%9F%9A%80" alt="Typing SVG" />
 
 <p>
-  <a href="mailto:sakkarin.smm@gmail.com"><img src="https://img.shields.io/badge/Email-sakkarin.smm%40gmail.com-3b82f6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=02050d" /></a>
+  <a href="mailto:devgodylector@gmail.com"><img src="https://img.shields.io/badge/Email-devgodylector%40gmail.com-3b82f6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=02050d" /></a>
   <img src="https://img.shields.io/badge/Location-Bangkok%2C%20TH-22d3ee?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=02050d" />
   <img src="https://komarev.com/ghpvc/?username=gody-developer&style=for-the-badge&color=818cf8&label=Profile+Views" />
 </p>
