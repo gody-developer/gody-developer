@@ -22,33 +22,6 @@ From real-time dashboards to mobile apps and AI tools, I care about **clean arch
 
 ---
 
-### 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🃏 <a href="https://zuppo-official.com/">ZUPPO</a></h4>
-      Thai platform for opening trading cards online and buying &amp; selling collectibles — multi-seller marketplace, personal vault, drop calendar, restock alerts and a card price checker with history.
-      <br/><br/>
-      <code>Next.js</code> <code>Marketplace</code> <code>E-commerce</code> <code>Cloudflare</code>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🎮 <a href="https://gd-team-studio.com/">GD Team Studio</a></h4>
-      Store &amp; studio for FiveM server scripts and 3D vehicle/weapon models. Point payments with instant delivery to each buyer's account, plus docs, service status and a partner showcase.
-      <br/><br/>
-      <code>Next.js</code> <code>E-commerce</code> <code>Digital Delivery</code> <code>FiveM</code>
-    </td>
-    <td width="33%" valign="top">
-      <h4>🛰️ GPS Vehicle Tracker</h4>
-      Vehicle tracking app with live GPS positions on a map and full CRUD admin tools — hand-coded from scratch, before AI coding tools existed.
-      <br/><br/>
-      <code>GPS</code> <code>Maps</code> <code>CRUD</code> <code>Real-time</code>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 🛠️ Tech Stack
 
 <p align="center">
