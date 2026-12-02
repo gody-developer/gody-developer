@@ -20,10 +20,6 @@ I'm a developer who loves turning ideas into products people actually enjoy usin
 From real-time dashboards to mobile apps and AI tools, I care about **clean architecture**,
 **smooth interactions** and **shipping things that matter**.
 
-- 💼 **Freelance Full-Stack Developer** — 2023 → Present
-- 🎓 **B.Sc. Computer Science**, KMUTNB — 2019 → 2023
-- 🇹🇭 Based in **Bangkok, Thailand**
-
 ---
 
 ### 🚀 Featured Projects
